@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "gusto": {
+      "url": "https://api.universalmcp.app/mcp/gusto"
+    },
+    "adp-workforce-now": {
+      "url": "https://api.universalmcp.app/mcp/adp-workforce-now"
+    },
+    "workday-financials": {
+      "url": "https://api.universalmcp.app/mcp/workday-financials"
+    }
+  }
+}

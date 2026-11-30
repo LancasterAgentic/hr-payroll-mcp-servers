@@ -1,0 +1,341 @@
+{
+  "hub": {
+    "name": "UniversalMCP",
+    "website": "https://universalmcp.app",
+    "directory": "https://universalmcp.app/directory/",
+    "mcpUrl": "https://api.universalmcp.app/mcp",
+    "transport": "streamable-http",
+    "auth": "oauth2.1-dynamic-discovery",
+    "pricing": "100% free for everyone",
+    "operator": "Lancaster Agentic LLC",
+    "contact": "ops@universalmcp.app"
+  },
+  "vertical": "hr-payroll-mcp-servers",
+  "count": 36,
+  "servers": [
+    {
+      "slug": "gusto",
+      "name": "Gusto",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/gusto",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/gusto",
+      "guideUrl": "https://universalmcp.app/mcp/gusto"
+    },
+    {
+      "slug": "adp-workforce-now",
+      "name": "ADP Workforce Now",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/adp-workforce-now",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/adp-workforce-now",
+      "guideUrl": "https://universalmcp.app/mcp/adp-workforce-now"
+    },
+    {
+      "slug": "workday-financials",
+      "name": "Workday Financial Management",
+      "category": "ERP",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/workday-financials",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/workday-financials",
+      "guideUrl": "https://universalmcp.app/mcp/workday-financials"
+    },
+    {
+      "slug": "lever",
+      "name": "Lever",
+      "category": "HR & Payroll",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/lever",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/lever",
+      "guideUrl": "https://universalmcp.app/mcp/lever"
+    },
+    {
+      "slug": "greenhouse-job-board",
+      "name": "Greenhouse Job Board",
+      "category": "Industry-Specific Vertical",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/greenhouse-job-board",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/greenhouse-job-board",
+      "guideUrl": "https://universalmcp.app/mcp/greenhouse-job-board"
+    },
+    {
+      "slug": "personio",
+      "name": "Personio",
+      "category": "HR & Payroll",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/personio",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/personio",
+      "guideUrl": "https://universalmcp.app/mcp/personio"
+    },
+    {
+      "slug": "justworks",
+      "name": "Justworks",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/justworks",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/justworks",
+      "guideUrl": "https://universalmcp.app/mcp/justworks"
+    },
+    {
+      "slug": "paychex",
+      "name": "Paychex",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/paychex",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/paychex",
+      "guideUrl": "https://universalmcp.app/mcp/paychex"
+    },
+    {
+      "slug": "paylocity",
+      "name": "Paylocity",
+      "category": "HR & Payroll",
+      "integrationMode": "openapi",
+      "mcpUrl": "https://api.universalmcp.app/mcp/paylocity",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/paylocity",
+      "guideUrl": "https://universalmcp.app/mcp/paylocity"
+    },
+    {
+      "slug": "paycor",
+      "name": "Paycor",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/paycor",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/paycor",
+      "guideUrl": "https://universalmcp.app/mcp/paycor"
+    },
+    {
+      "slug": "paycom",
+      "name": "Paycom",
+      "category": "HR & Payroll",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/paycom",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/paycom",
+      "guideUrl": "https://universalmcp.app/mcp/paycom"
+    },
+    {
+      "slug": "ukg-pro",
+      "name": "UKG Pro",
+      "category": "HR & Payroll",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/ukg-pro",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/ukg-pro",
+      "guideUrl": "https://universalmcp.app/mcp/ukg-pro"
+    },
+    {
+      "slug": "namely",
+      "name": "Namely",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/namely",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/namely",
+      "guideUrl": "https://universalmcp.app/mcp/namely"
+    },
+    {
+      "slug": "trinet",
+      "name": "TriNet",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/trinet",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/trinet",
+      "guideUrl": "https://universalmcp.app/mcp/trinet"
+    },
+    {
+      "slug": "remote",
+      "name": "Remote",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/remote",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/remote",
+      "guideUrl": "https://universalmcp.app/mcp/remote"
+    },
+    {
+      "slug": "oyster-hr",
+      "name": "Oyster HR",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/oyster-hr",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/oyster-hr",
+      "guideUrl": "https://universalmcp.app/mcp/oyster-hr"
+    },
+    {
+      "slug": "papaya-global",
+      "name": "Papaya Global",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/papaya-global",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/papaya-global",
+      "guideUrl": "https://universalmcp.app/mcp/papaya-global"
+    },
+    {
+      "slug": "multiplier",
+      "name": "Multiplier",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/multiplier",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/multiplier",
+      "guideUrl": "https://universalmcp.app/mcp/multiplier"
+    },
+    {
+      "slug": "workable",
+      "name": "Workable",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/workable",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/workable",
+      "guideUrl": "https://universalmcp.app/mcp/workable"
+    },
+    {
+      "slug": "breezy-hr",
+      "name": "Breezy HR",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/breezy-hr",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/breezy-hr",
+      "guideUrl": "https://universalmcp.app/mcp/breezy-hr"
+    },
+    {
+      "slug": "jazzhr",
+      "name": "JazzHR",
+      "category": "HR & Payroll",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/jazzhr",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/jazzhr",
+      "guideUrl": "https://universalmcp.app/mcp/jazzhr"
+    },
+    {
+      "slug": "smartrecruiters",
+      "name": "SmartRecruiters",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/smartrecruiters",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/smartrecruiters",
+      "guideUrl": "https://universalmcp.app/mcp/smartrecruiters"
+    },
+    {
+      "slug": "icims",
+      "name": "iCIMS",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/icims",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/icims",
+      "guideUrl": "https://universalmcp.app/mcp/icims"
+    },
+    {
+      "slug": "jobvite",
+      "name": "Jobvite",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/jobvite",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/jobvite",
+      "guideUrl": "https://universalmcp.app/mcp/jobvite"
+    },
+    {
+      "slug": "recruitee-tellent",
+      "name": "Recruitee (Tellent)",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/recruitee-tellent",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/recruitee-tellent",
+      "guideUrl": "https://universalmcp.app/mcp/recruitee-tellent"
+    },
+    {
+      "slug": "teamtailor",
+      "name": "Teamtailor",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/teamtailor",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/teamtailor",
+      "guideUrl": "https://universalmcp.app/mcp/teamtailor"
+    },
+    {
+      "slug": "15five",
+      "name": "15Five",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/15five",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/15five",
+      "guideUrl": "https://universalmcp.app/mcp/15five"
+    },
+    {
+      "slug": "leapsome",
+      "name": "Leapsome",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/leapsome",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/leapsome",
+      "guideUrl": "https://universalmcp.app/mcp/leapsome"
+    },
+    {
+      "slug": "factorial",
+      "name": "Factorial",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/factorial",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/factorial",
+      "guideUrl": "https://universalmcp.app/mcp/factorial"
+    },
+    {
+      "slug": "deputy",
+      "name": "Deputy",
+      "category": "Collaboration & Productivity",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/deputy",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/deputy",
+      "guideUrl": "https://universalmcp.app/mcp/deputy"
+    },
+    {
+      "slug": "homebase",
+      "name": "Homebase",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/homebase",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/homebase",
+      "guideUrl": "https://universalmcp.app/mcp/homebase"
+    },
+    {
+      "slug": "7shifts",
+      "name": "7shifts",
+      "category": "Hospitality & Food",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/7shifts",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/7shifts",
+      "guideUrl": "https://universalmcp.app/mcp/7shifts"
+    },
+    {
+      "slug": "when-i-work",
+      "name": "When I Work",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/when-i-work",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/when-i-work",
+      "guideUrl": "https://universalmcp.app/mcp/when-i-work"
+    },
+    {
+      "slug": "clockify",
+      "name": "Clockify",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/clockify",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/clockify",
+      "guideUrl": "https://universalmcp.app/mcp/clockify"
+    },
+    {
+      "slug": "toggl-track",
+      "name": "Toggl Track",
+      "category": "HR & Payroll",
+      "integrationMode": "rest",
+      "mcpUrl": "https://api.universalmcp.app/mcp/toggl-track",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/toggl-track",
+      "guideUrl": "https://universalmcp.app/mcp/toggl-track"
+    },
+    {
+      "slug": "medallia",
+      "name": "Medallia",
+      "category": "HR & Payroll",
+      "integrationMode": "byo",
+      "mcpUrl": "https://api.universalmcp.app/mcp/medallia",
+      "oauthMetadataUrl": "https://api.universalmcp.app/.well-known/oauth-protected-resource/mcp/medallia",
+      "guideUrl": "https://universalmcp.app/mcp/medallia"
+    }
+  ]
+}

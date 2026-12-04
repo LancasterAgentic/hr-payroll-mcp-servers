@@ -1,19 +1,19 @@
-# HR & Payroll MCP Servers for ChatGPT, Claude & Gemini (3,534 Software Tools)
+# HR & Payroll MCP Servers for ChatGPT, Claude & Gemini (4,788 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **3,534 HRIS, payroll, recruiting, ATS, benefits administration, and workforce software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **4,788 HRIS, payroll, recruiting, ATS, benefits administration, and workforce software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,26 +40,31 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 3,534 HR & Payroll MCP Servers (14 Shards)
+## Browse All 4,788 HR & Payroll MCP Servers (19 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 255 | `10 By 10` to `Atriums` | 60.1 KB | [Browse 255 Tools](./stacks/part-001.md) |
-| **Part 002** | 257 | `ATS Anywhere` to `Chapp` | 60.0 KB | [Browse 257 Tools](./stacks/part-002.md) |
-| **Part 003** | 252 | `Charm Agentic Workforce For Human Centric Fraud` to `Develop Diverse` | 60.0 KB | [Browse 252 Tools](./stacks/part-003.md) |
-| **Part 004** | 258 | `Device.AI` to `Fast Payments for Any Workforce` | 60.1 KB | [Browse 258 Tools](./stacks/part-004.md) |
-| **Part 005** | 256 | `FastBots` to `Hireflix` | 60.0 KB | [Browse 256 Tools](./stacks/part-005.md) |
-| **Part 006** | 256 | `hireinator` to `JobBoardHQ Job Board Platform` | 60.0 KB | [Browse 256 Tools](./stacks/part-006.md) |
-| **Part 007** | 259 | `JobbyRecruit` to `MDI is XRD` | 60.1 KB | [Browse 259 Tools](./stacks/part-007.md) |
-| **Part 008** | 255 | `Mediads` to `OneVision` | 60.0 KB | [Browse 255 Tools](./stacks/part-008.md) |
-| **Part 009** | 253 | `Ongig Job Description Software` to `Prismforce AIQ Skills Intelligence` | 60.1 KB | [Browse 253 Tools](./stacks/part-009.md) |
-| **Part 010** | 255 | `Privio Time Tracking` to `SaaS Toolkit` | 60.1 KB | [Browse 255 Tools](./stacks/part-010.md) |
-| **Part 011** | 253 | `SaaSphire` to `Spryple` | 60.1 KB | [Browse 253 Tools](./stacks/part-011.md) |
-| **Part 012** | 254 | `Sputnik IT Solutions` to `Thirst` | 60.1 KB | [Browse 254 Tools](./stacks/part-012.md) |
-| **Part 013** | 256 | `Thoughtly` to `VRR Parking` | 59.9 KB | [Browse 256 Tools](./stacks/part-013.md) |
-| **Part 014** | 215 | `VScout` to `🐰 Bencher` | 50.7 KB | [Browse 215 Tools](./stacks/part-014.md) |
+| **Part 001** | 253 | `10 By 10` to `ANZEND` | 60.0 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 253 | `ApexHire` to `beUplifter` | 60.0 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 253 | `Bevchek Draft Beer Management and Monitoring` to `Chord Identifier` | 60.2 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 248 | `ChordOne` to `Custom Church Apps` | 59.8 KB | [Browse 248 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 252 | `Custom Optimization & Predictive Analytics Solutions` to `EduSeven` | 60.2 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 257 | `Edushade` to `Forganiser` | 60.1 KB | [Browse 257 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 250 | `Forge Automation` to `Hilan HR` | 60.0 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 255 | `Hilbert` to `Intelecy no-code Industrial AI` | 60.2 KB | [Browse 255 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 256 | `inteliLIGHT` to `Labor Time Tracker` | 60.0 KB | [Browse 256 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 254 | `Labourly` to `MinMaxHR` | 60.0 KB | [Browse 254 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 254 | `Mint66` to `Obscurity Labs` | 60.1 KB | [Browse 254 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 251 | `Ocast` to `Pikkola Lab` | 60.1 KB | [Browse 251 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 253 | `Pillar-OS` to `ReadyATS` | 60.1 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 255 | `ReadyOn` to `Scalably` | 60.0 KB | [Browse 255 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 252 | `ScaleOps` to `Software Development` | 60.1 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 250 | `Software On Rails` to `Talkfreely Internal Communications App` | 60.1 KB | [Browse 250 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-016.md) |
+| **Part 017** | 253 | `TalkHiring` to `Trainual` | 60.0 KB | [Browse 253 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-017.md) |
+| **Part 018** | 255 | `Transferz` to `WebWork Time Tracker` | 60.2 KB | [Browse 255 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-018.md) |
+| **Part 019** | 234 | `WedgeCommerce` to `🐰 Bencher` | 55.4 KB | [Browse 234 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-019.md) |
 
 ---
 

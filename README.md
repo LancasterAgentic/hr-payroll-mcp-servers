@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse HR & Payroll by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/hr-payroll/](https://lancasteragentic.github.io/hr-payroll/) and live at [https://universalmcp.app/category/hr-and-payroll](https://universalmcp.app/category/hr-and-payroll):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Payroll Processing & Tax Filing](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/payroll-tax-filing-mcp-servers.md)** | 620 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/payroll-tax-filing/) |
+| **[Applicant Tracking (ATS) & Recruiting](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/applicant-tracking-ats-mcp-servers.md)** | 1,008 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/applicant-tracking-ats/) |
+| **[Core HRIS, Employee Directory & Onboarding](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/core-hris-onboarding-mcp-servers.md)** | 661 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/core-hris-onboarding/) |
+| **[Time Tracking, Shift Scheduling & Workforce Management](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/time-attendance-scheduling-mcp-servers.md)** | 1,124 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/time-attendance-scheduling/) |
+| **[Benefits Administration, 401(k) & Open Enrollment](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/benefits-administration-mcp-servers.md)** | 299 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/benefits-administration/) |
+| **[Performance Reviews, 360 Feedback & Engagement](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/performance-engagement-mcp-servers.md)** | 402 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/performance-engagement/) |
+| **[Global EOR, International Payroll & Contractors](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/global-eor-contractor-pay-mcp-servers.md)** | 314 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/global-eor-contractor-pay/) |
+| **[Background Checks, I-9 & Pre-Employment Screening](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/background-checks-screening-mcp-servers.md)** | 199 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/background-checks-screening/) |
+| **[Staffing Agencies, Temp Placement & VMS](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/staffing-recruiting-agencies-mcp-servers.md)** | 255 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/staffing-recruiting-agencies/) |
+| **[Compensation Benchmarking, Pay Bands & Equity](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/industries/compensation-equity-management-mcp-servers.md)** | 250 | [Docs Page](https://lancasteragentic.github.io/hr-payroll/compensation-equity-management/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured HR & Payroll Software Integrations
 
 | Software | Category | Description | Connect |

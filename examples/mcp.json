@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "gusto": {
+      "url": "https://api.universalmcp.app/mcp/gusto"
+    },
+    "canvas-lms": {
+      "url": "https://api.universalmcp.app/mcp/canvas-lms"
+    },
+    "adp-workforce-now": {
+      "url": "https://api.universalmcp.app/mcp/adp-workforce-now"
+    }
+  }
+}

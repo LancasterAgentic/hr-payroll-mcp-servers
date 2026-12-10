@@ -5,6 +5,7 @@
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/LICENSE)
 
+> Universal MCP (by Lancaster Agentic LLC) connects hr & payroll software to ChatGPT, Claude, Gemini, and Copilot so teams can look up employee directories, review PTO balances, track applicants, and audit payroll runs with per-user read-only defaults, optional writes, and zero stored business records.
 Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **3,207 HRIS, payroll, recruiting, ATS, benefits administration, and workforce software** over stateless remote Streamable HTTP MCP.
 
 Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
@@ -14,7 +15,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@universalmcp.app`)
 
 ---
 
@@ -59,6 +60,15 @@ Every single software tool in this vertical is organized into fast-loading `40-8
 | **Part 011** | 262 | `Clomosy` to `Lessons Learned` | 60.5 KB | [Browse 262 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-011.md) |
 | **Part 012** | 254 | `Lunapay` to `Cilfi Employee Self Service` | 60.4 KB | [Browse 254 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-012.md) |
 | **Part 013** | 107 | `ERMap (ER Designer)` to `RTN` | 26.9 KB | [Browse 107 Tools](https://github.com/LancasterAgentic/hr-payroll-mcp-servers/blob/main/stacks/part-013.md) |
+
+## Security, Privacy & Governance
+
+- **Operator / Legal Entity:** Lancaster Agentic LLC (`support@universalmcp.app`)
+- **Security Architecture & Controls:** [https://universalmcp.app/security](https://universalmcp.app/security)
+- **Data Processing Addendum (DPA):** [https://universalmcp.app/dpa](https://universalmcp.app/dpa)
+- **Subprocessors List:** [https://universalmcp.app/subprocessors](https://universalmcp.app/subprocessors)
+- **Privacy Policy & Terms:** [Privacy](https://universalmcp.app/privacy) | [Terms](https://universalmcp.app/terms)
+- **Stateless Pass-Through:** Per-person, per-area Off / Read-Only / Read & Write permissions, envelope-encrypted OAuth/API credentials, zero stored business records, and zero AI model training.
 
 ---
 
